@@ -1,0 +1,12 @@
+name: report_growth
+summary: The Growth report plugin is a Moodle plugin that collects information for management teams.
+description: |
+  Ever wondered when all those users arrived at the platform? When people started to use their mobile phone? When all those questions arrived in the question bank?  The growth report shows how your Moodle has grown 
+using graphs.
+  Management can use these numbers to make decissions. But the info can also be helpfull for admins and Moodle managers, therefore we added category based reports. But also teachers can use this report in a course to get a better overview what happened when.
+labels:
+  - fully-free
+category: report
+links:
+  docs: https://github.com/ewallah/moodle-report_growth/README.md
+  issues: https://github.com/ewallah/moodle-report_growth/issues

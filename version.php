@@ -27,7 +27,7 @@ defined('MOODLE_INTERNAL') || die;
 
 $plugin->component = 'report_growth';
 $plugin->maturity = MATURITY_STABLE;
-$plugin->release = 'v5.3.1';
-$plugin->version = 2026111300;
+$plugin->release = 'v5.4.1';
+$plugin->version = 2026121300;
 $plugin->requires = 2026042000;
 $plugin->supported = [502, 503];
